@@ -1,11 +1,11 @@
 import React from 'react'
+import Home from './components/Home/Home'
 
-type Props = {}
-
-function page({}: Props) {
+export default function HomePage() {
   return (
-    <div>page</div>
+    <div>
+    <Home />
+    </div>
   )
 }
-
-export default page
+  
